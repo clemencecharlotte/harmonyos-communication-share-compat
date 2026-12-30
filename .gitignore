@@ -1,0 +1,36 @@
+# Deny by default. Only explicitly reviewed release artifacts are allowed.
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/SECURITY.md
+!/NOTICE.md
+!/LICENSE
+!/TESTING.md
+!/src/
+/src/*
+!/src/link-readiness.mjs
+!/test/
+/test/*
+!/test/link-readiness.test.mjs
+
+# Never add private materials, generated output or third-party artifacts.
+**/.env
+**/.env.*
+**/*.log
+**/*.err
+**/*.end
+**/*.guard
+**/*.before
+**/*.bak
+**/*.pem
+**/*.key
+**/*.pfx
+**/*.p12
+**/*.exe
+**/*.dll
+**/*.pyd
+**/*.obj
+**/*.pyc
+**/*.zip
+**/__pycache__/
